@@ -56,7 +56,7 @@ Pattern analysis across 4 Colosseum hackathons — Renaissance '24, Radar '24, C
 
 ## Installation
 
-1. Visit [sagapad.com/skills/hackathon-social-playbook](https://sagapad.com/skills/hackathon-social-playbook)
+1. Visit [sagapad.com/skills/hackathon-project-social-playbook](https://sagapad.com/skills/hackathon-project-social-playbook)
 2. Click **Equip Skill**
 3. Use with Claude to generate your playbook
 
